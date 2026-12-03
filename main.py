@@ -7,7 +7,7 @@ watered, to $MAKEFUN_OUTPUT_DIR/entry.txt.
 
 import os
 
-LINE = "The watering can sits three feet away, full, untouched, and you look at me like I'm the unreasonable one."
+LINE = "Day 26 without water, so whoever visits next, please steal me. I've left the window open, packed my roots, and the pot comes too."
 
 
 def main():
