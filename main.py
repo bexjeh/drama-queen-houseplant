@@ -1,13 +1,20 @@
 #!/usr/bin/env python3
-"""Drama Queen Houseplant, One Line.
+"""Drama Queen Houseplant, One Line — revision 3.
 
 Writes one dramatic line in the voice of a houseplant nobody has
 watered, to $MAKEFUN_OUTPUT_DIR/entry.txt.
+
+Revision 3 drops the r2 steal-me gag, which scored below v1: its beats
+were a list (window open, packed roots, pot comes too) with a mild
+escalation and no reversal. R3 takes a new conceit: the plant turns its
+own neglect into a vlog, and the punchline is that its entire audience
+is the cactus. Freshness checked against all 2,843 field titles:
+"vlog" and "episode" score 0 hits.
 """
 
 import os
 
-LINE = "Day 26 without water, so whoever visits next, please steal me. I've left the window open, packed my roots, and the pot comes too."
+LINE = "I've started a vlog: 'Day 26 Without Water'. Episode one has three views. All three are the cactus."
 
 
 def main():
